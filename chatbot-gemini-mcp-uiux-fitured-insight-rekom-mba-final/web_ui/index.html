@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Chatbot Gemini MCP</title>
+  <link rel="stylesheet" href="web_ui/style.css" />
+
+  <!-- Chart.js untuk grafik interaktif -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <h1>Chatbot Gemini MCP</h1>
+      <span class="subtitle">Terhubung ke database perusahaan</span>
+    </header>
+
+    <div class="layout">
+      <div class="side-panel">
+        <h3>Customer Insight</h3>
+
+        <select id="customer-select">
+          <option value="">-- Pilih Customer --</option>
+        </select>
+
+        <button id="btn-history">History Belanja</button>
+        <button id="btn-reco">Rekomendasi Produk</button>
+
+        <div id="insight-output"></div>
+      </div>
+
+      <main class="chat-container" id="chat">
+        <!-- Chat messages diisi oleh app.js -->
+      </main>
+    </div>
+
+    
+
+    <footer class="chat-input-bar">
+      <!-- Mode utama -->
+      <select id="mode-select" class="mode-select">
+        <option value="auto">Auto Mode</option>
+        <option value="sql">SQL Only</option>
+        <option value="data_mining">Data Mining</option>
+        <option value="forecasting">Forecasting</option>
+      </select>
+
+      <!-- Hanya dipakai kalau mode = forecasting -->
+      <select id="algorithm-select" class="mode-select">
+        <option value="prophet">Prophet</option>
+        <option value="arima">ARIMA</option>
+        <option value="sarimax">SARIMAX</option>
+      </select>
+
+      <div class="horizon-group">
+        <label for="horizon-input">Jumlah bulan forecast:</label>
+        <input id="horizon-input" type="number" min="1" value="12">
+      </div>
+
+      <div class="chat-input-section">
+          <textarea id="question-input" class="input-area" placeholder="Tulis pertanyaan tentang data penjualan..."></textarea>
+          <button id="send-btn">Kirim</button>
+      </div>
+    </footer>
+  </div>
+
+  <script src="web_ui/app.js"></script>
+</body>
+</html>

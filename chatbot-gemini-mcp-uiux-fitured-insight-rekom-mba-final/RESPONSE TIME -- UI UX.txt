@@ -1,0 +1,10 @@
+RESPONSE TIME -- UI UX
+
+Pertanyaan : hitung slope dari total penjualan setiap bulan pada tahun 2024
+Response time : 51.847 detik
+
+Pertanyaan : Berapa total penjualan tiap tahun?
+Response time : 16.24 detik
+
+Pertanyaan : lakukan sales forecasting untuk total penjualan tahun 2026 dengan menggunakan algoritma prophet.
+Response time : 44.27 detik

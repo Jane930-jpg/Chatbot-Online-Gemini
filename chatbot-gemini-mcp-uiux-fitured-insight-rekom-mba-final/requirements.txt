@@ -1,0 +1,11 @@
+mcp[cli]
+sqlalchemy
+pymysql
+mysql-connector-python
+pandas
+llama-index-core
+llama-index-llms-gemini
+llama-index-embeddings-gemini
+google-generativeai
+python-dotenv
+flask
